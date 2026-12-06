@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LockStep</string>
+    <string name="alarm_channel_name">Strict Alarms</string>
+    <string name="alarm_channel_desc">No-snooze alarm playback and full-screen alerts</string>
+    <string name="wakecheck_channel_name">Wake Check</string>
+    <string name="wakecheck_channel_desc">Post-dismissal confirmation prompts</string>
+    <string name="reminder_channel_name">Reminders</string>
+    <string name="reminder_channel_desc">Standard and Persistent Nudge reminders</string>
+    <string name="routine_channel_name">Active Routine</string>
+    <string name="routine_channel_desc">Ongoing sequential routine timer notifications</string>
+</resources>
