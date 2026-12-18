@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 600" width="1120" height="600" role="img" aria-label="LockStep Strict No-Snooze Android Alarm, Pose Verification and Routine Architecture">
+  <defs>
+    <linearGradient id="lbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="lamber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <linearGradient id="lcyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <marker id="larr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+    <style>
+      .t { font: 700 25px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #F8FAFC; }
+      .sub { font: 400 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+      .sec { font: 700 11.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; letter-spacing: 1.1px; fill: #CBD5E1; }
+      .mono { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #F1F5F9; }
+      .body { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; fill: #94A3B8; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="600" rx="18" fill="url(#lbg)"/>
+  <rect x="1" y="1" width="1118" height="598" rx="17" fill="none" stroke="#1F2937" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="36" y="30" width="6" height="44" rx="3" fill="url(#lamber)"/>
+  <text x="54" y="53" class="t">LockStep</text>
+  <text x="188" y="52" class="mono">Kotlin 2.0 • Jetpack Compose M3 • Room KSP • CameraX + ML Kit</text>
+  <text x="54" y="73" class="sub">Strict No-Snooze Alarm Engine, Pose-Verified Push-Up Dismissal &amp; Sequential Routine Runner</text>
+
+  <!-- Top Flow: Alarm Trigger -> Service -> Task Gate -> Wake Check -->
+  <rect x="36" y="100" width="1048" height="140" rx="12" fill="#0E1420" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="36" y="100" width="1048" height="4" rx="2" fill="url(#lamber)"/>
+  <text x="56" y="126" class="sec">STRICT NO-SNOOZE ALARM LIFECYCLE</text>
+
+  <rect x="56" y="142" width="222" height="78" rx="8" fill="#131B2E" stroke="#1F2937"/>
+  <text x="70" y="166" class="mono">ExactAlarmScheduler</text>
+  <text x="70" y="186" class="body">AlarmManager.setAlarmClock</text>
+  <text x="70" y="204" class="body">+ BOOT_COMPLETED recovery</text>
+
+  <line x1="278" y1="181" x2="306" y2="181" stroke="#64748B" stroke-width="2" marker-end="url(#larr)"/>
+
+  <rect x="310" y="142" width="232" height="78" rx="8" fill="#131B2E" stroke="#EF4444" stroke-opacity="0.5"/>
+  <text x="324" y="166" class="mono">Foreground AlarmService</text>
+  <text x="324" y="186" class="body">Continuous USAGE_ALARM audio</text>
+  <text x="324" y="204" class="body">+ vibration (zero snooze)</text>
+
+  <line x1="542" y1="181" x2="570" y2="181" stroke="#64748B" stroke-width="2" marker-end="url(#larr)"/>
+
+  <rect x="574" y="142" width="232" height="78" rx="8" fill="#131B2E" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="588" y="166" class="mono">Mandatory Dismissal Gate</text>
+  <text x="588" y="186" class="body">AlarmRingActivity enforces</text>
+  <text x="588" y="204" class="body">verified challenge completion</text>
+
+  <line x1="806" y1="181" x2="834" y2="181" stroke="#64748B" stroke-width="2" marker-end="url(#larr)"/>
+
+  <rect x="838" y="142" width="226" height="78" rx="8" fill="#131B2E" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="852" y="166" class="mono">Wake Check Follow-Up</text>
+  <text x="852" y="186" class="body">90s post-dismissal check or</text>
+  <text x="852" y="204" class="body">automatic re-trigger</text>
+
+  <!-- Middle: 5 Challenge Gates -->
+  <rect x="36" y="262" width="1048" height="134" rx="12" fill="#0E1420" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="36" y="262" width="1048" height="4" rx="2" fill="url(#lcyan)"/>
+  <text x="56" y="288" class="sec">VERIFIED DISMISSAL CHALLENGES (TaskChallengeEngine + PushupCameraTracker)</text>
+
+  <rect x="56" y="304" width="268" height="74" rx="8" fill="#131B2E" stroke="#06B6D4" stroke-opacity="0.5"/>
+  <text x="70" y="326" class="mono">ML Kit Pose Push-Ups</text>
+  <text x="70" y="346" class="body">Plank angle ≥145° • elbow &lt;100°→&gt;150°</text>
+  <text x="70" y="364" class="body">Front CameraX real-time pose tracker</text>
+
+  <rect x="338" y="304" width="174" height="74" rx="8" fill="#131B2E" stroke="#1F2937"/>
+  <text x="352" y="326" class="mono">Math Solver</text>
+  <text x="352" y="346" class="body">Easy / Medium / Hard</text>
+  <text x="352" y="364" class="body">multi-step arithmetic</text>
+
+  <rect x="526" y="304" width="174" height="74" rx="8" fill="#131B2E" stroke="#1F2937"/>
+  <text x="540" y="326" class="mono">Exact Phrase</text>
+  <text x="540" y="346" class="body">Case-sensitive typing</text>
+  <text x="540" y="364" class="body">cognitive wake gate</text>
+
+  <rect x="714" y="304" width="174" height="74" rx="8" fill="#131B2E" stroke="#1F2937"/>
+  <text x="728" y="326" class="mono">Shake Counter</text>
+  <text x="728" y="346" class="body">SensorManager g-force</text>
+  <text x="728" y="364" class="body">threshold tracking</text>
+
+  <rect x="902" y="304" width="162" height="74" rx="8" fill="#131B2E" stroke="#1F2937"/>
+  <text x="916" y="326" class="mono">QR / Barcode</text>
+  <text x="916" y="346" class="body">ML Kit Vision scan</text>
+  <text x="916" y="364" class="body">(out-of-bed gate)</text>
+
+  <!-- Bottom Row: Routines, Reminders, Storage/UI -->
+  <rect x="36" y="418" width="336" height="146" rx="12" fill="#0E1420" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="56" y="446" class="sec">SEQUENTIAL ROUTINE RUNNER</text>
+  <text x="56" y="472" class="mono">RoutineRunnerManager</text>
+  <text x="56" y="494" class="body">• Ordered multi-step blocks &amp; timers</text>
+  <text x="56" y="514" class="body">• 3D Orbital progress dial &amp; haptics</text>
+  <text x="56" y="534" class="body">• Optional per-step task verification</text>
+
+  <rect x="392" y="418" width="336" height="146" rx="12" fill="#0E1420" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="412" y="446" class="sec">ESCALATING REMINDERS &amp; STORAGE</text>
+  <text x="412" y="472" class="mono">Room KSP + DataStore + StateFlow</text>
+  <text x="412" y="494" class="body">• Once / Daily / Weekly schedules</text>
+  <text x="412" y="514" class="body">• Persistent Nudge repeat escalation</text>
+  <text x="412" y="534" class="body">• Local-first schema migrations</text>
+
+  <rect x="748" y="418" width="336" height="146" rx="12" fill="#0E1420" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="768" y="446" class="sec">PERMISSIONS HEALTH &amp; 3D M3 UI</text>
+  <text x="768" y="472" class="mono">5-Tab Obsidian Compose Shell</text>
+  <text x="768" y="494" class="body">• Exact Alarm + Full-Screen Intent check</text>
+  <text x="768" y="514" class="body">• Unrestricted battery whitelist shortcuts</text>
+  <text x="768" y="534" class="body">• 3D press-tilt cards &amp; haptic controls</text>
+</svg>

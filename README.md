@@ -1,6 +1,13 @@
 # LockStep
 
+[![Android CI](https://github.com/Anshgrinds/LockStep/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Anshgrinds/LockStep/actions/workflows/android-ci.yml)
+[![Platform: Android](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026%E2%80%9335)-3DDC84?logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.0%20%2B%20Compose%20M3-7F52FF?logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 **LockStep** is a strict no-snooze Android alarm, sequential routine setter, and escalating reminder application built with **Kotlin**, **Jetpack Compose (Material 3)**, **Room**, and **ML Kit**.
+
+![LockStep Strict No-Snooze Alarm and Routine Architecture](docs/architecture.svg)
 
 ---
 
@@ -66,7 +73,7 @@ app/src/main/java/com/lockstep/app/
 
 1. **Open in Android Studio** (Ladybug / AGP `8.7.2`+) or build via CLI with JDK 17 + Android SDK 35:
    ```bash
-   gradle assembleDebug
+   ./gradlew assembleDebug
    ```
 2. **Install via USB (`adb`):**
    ```bash
